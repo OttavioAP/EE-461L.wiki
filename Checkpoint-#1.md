@@ -1,4 +1,4 @@
-**R1-1: Project Plan. **
+****R1-1: Project Plan. ****
 
 The team name is Wormipedes, and our team members are Tyler Ferrari, Ottavio Peruzzi, Qingyang(Abby) Hu, Anjie Shen, and Bilal Quraishi. We decided to use JIRA to track our progress, GIT to collaborate on the implementation, Google Drive to document additional information. We break down our checkpoint 1 tasks into four subtasks: project plan(3 story points), features onboard(6 story points), high-level sketch(3 story points), and choice of tools and approach(4 story points). We decided to use tools we learned during the class, such as Python, React.js, MongoDB, PyTest, Heroku Cloud Deploy.
 
