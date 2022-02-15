@@ -10,27 +10,40 @@ https://wormipedes.atlassian.net/jira/software/projects/HSP/boards/1
 1. User Story
 
 Part 1: Login/Register
+
 As a new user, I want to be able to create a new user account so that I can use this service ->  If the user clicks on New User, display a pop-up that allows them to enter a new user id and password. 
+
 As a returning user, I want to be able to log in to my existing account -> A sign-in area where users can sign in by providing their user id and password.
+
 As a project manager, I want my login information to be encrypted so my data is not exposed
 
 Part 2: Project creation and view
+
 As a user, I wish to create a new project by providing project name, description, 
 and projectID
+
 As a user, I want to be able to log in to an existing project
+
 As a user, I wish to delete a project that is created by me(optional)
+
 As a user, I want to make sure that the project I made cannot be deleted by other people without permission(optional)
 
 Part 3: Hardware sets
+
 As a user, I want to be able to see the total capacity and current availability for HW1 and HW2
+
 As a user, I want to be able to check out some amount of HW1 and HW2 as long as there are still available
+
 As a user, I want to be able to check in some amount of HW1 and HW2 as long as the amount is less than what I check out
 
 Part 4: Datasets
+
 As a user, I want to be able to access some public datasets if I want -> display area (text) which shows a bulleted list of datasets available on the public dataset(link+metadata/description)
+
 As a user, I would like to have the option to download the datasets I want
 
 Part 5: Logout
+
 As a existing user, I want to be able to logout the website easily
 
 2. Technical debt
